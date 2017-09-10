@@ -10,8 +10,12 @@ The architecture will be model view controller (MVC)
 * Service oriented architecture.
 ## Team Members
 Santiago Uribe Velasquez – Scrum master
+
 Juan Camilo Calderón -  Config Manager 
+
 Luis Palacios – Product owner
+
 Santiago Umaña – Tester
+
 Samuel - Main Developer
 
